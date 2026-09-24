@@ -1,5 +1,3 @@
-![Carta em velino com selo de cera](images/letter.jpg)
-
 # mesa-press
 
 Sabe aquele papel que o mestre quer entregar na mesa — a carta lacrada, o cartaz de procurado, o recorte de jornal? O mesa-press pega um Markdown com um bloco YAML no topo e vira **PDF para imprimir**, em A5 ou A6.
